@@ -10,3 +10,6 @@ fieldSpecs:
 - kind: ManagedCluster
   path: metadata/annotations
   create: true
+- kind: ManagedClusterSet
+  path: metadata/annotations
+  create: true

@@ -7,9 +7,6 @@ metadata:
 annotations:
   argocd.argoproj.io/hook: Skip
 fieldSpecs:
-- kind: Namespace
-  path: metadata/annotations
-  create: true
 - kind: ManagedClusterSet
   path: metadata/annotations
   create: true
