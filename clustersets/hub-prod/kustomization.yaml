@@ -14,6 +14,7 @@ transformers:
 resources:
   - managedclusterset.yml
   - managedcluster.yml  ###  This adds the hub cluster to this clusterset.
+  - hub-prod.yml
   - ../../policies/common/acm-placements/ocp
 
 
