@@ -1,0 +1,20 @@
+---
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: policy-per-cluster
+  namespace: openshift-gitops
+spec:
+  clusterResourceWhitelist:
+    - group: cluster.open-cluster-management.io
+      kind: ManagedCluster
+    - group: '*'
+      kind: Namespace
+  destinations:
+    - namespace: '*'
+      server: '*'
+  namespaceResourceWhitelist:
+    - group: '*'
+      kind: ConfigMap
+  sourceRepos:
+    - '*'

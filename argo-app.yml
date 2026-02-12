@@ -1,0 +1,14 @@
+---
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: test-whitlist-only
+  namespace: openshift-gitops
+spec:
+  destination:
+    server: 'https://kubernetes.default.svc'
+  project: policy-per-cluster
+  source:
+    path: clustersets/hub-prod
+    repoURL: 'https://github.com/brian-jarvis/limit-argo-sync.git'
+    targetRevision: HEAD
